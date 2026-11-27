@@ -1,0 +1,76 @@
+{
+ "H": {
+  "PLAIN": [
+   13,
+   5,
+   160,
+   2,
+   360,
+   284
+  ],
+  "CRC": [
+   20,
+   9,
+   125,
+   101,
+   360,
+   284
+  ],
+  "CRCQ": [
+   2045,
+   481,
+   227,
+   161,
+   360,
+   284
+  ],
+  "PAR": [
+   2050,
+   482,
+   228,
+   92,
+   360,
+   284
+  ]
+ },
+ "censored": {
+  "PLAIN": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "CRC": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "CRCQ": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "PAR": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "stop": {
+  "PLAIN": 4170,
+  "CRC": 4170,
+  "CRCQ": 6000,
+  "PAR": 6000
+ }
+}
